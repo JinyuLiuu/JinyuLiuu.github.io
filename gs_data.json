@@ -1,7 +1,7 @@
 {
   "name": "Jinyu Liu",
   "citedby": 137,
-  "updated": "2026-12-21T17:43:34.039325+00:00",
+  "updated": "2026-12-23T15:38:20.110533+00:00",
   "publications": {
     "oPK92GMAAAAJ:qjMakFHDy7sC": {
       "author_pub_id": "oPK92GMAAAAJ:qjMakFHDy7sC",
@@ -10,8 +10,8 @@
       },
       "num_citations": 125
     },
-    "oPK92GMAAAAJ:W7OEmFMy1HYC": {
-      "author_pub_id": "oPK92GMAAAAJ:W7OEmFMy1HYC",
+    "oPK92GMAAAAJ:WF5omc3nYNoC": {
+      "author_pub_id": "oPK92GMAAAAJ:WF5omc3nYNoC",
       "bib": {
         "title": "Unison: Benchmarking Unified Multimodal Models via Synergistic Understanding and Generation"
       },
