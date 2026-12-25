@@ -1,14 +1,14 @@
 {
   "name": "Jinyu Liu",
-  "citedby": 137,
-  "updated": "2026-12-23T15:38:20.110533+00:00",
+  "citedby": 139,
+  "updated": "2026-12-25T15:34:27.559482+00:00",
   "publications": {
     "oPK92GMAAAAJ:qjMakFHDy7sC": {
       "author_pub_id": "oPK92GMAAAAJ:qjMakFHDy7sC",
       "bib": {
         "title": "Modality-Aware Contrastive Instance Learning with Self-Distillation for Weakly-Supervised Audio-Visual Violence Detection"
       },
-      "num_citations": 125
+      "num_citations": 127
     },
     "oPK92GMAAAAJ:WF5omc3nYNoC": {
       "author_pub_id": "oPK92GMAAAAJ:WF5omc3nYNoC",
